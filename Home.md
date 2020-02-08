@@ -1,0 +1,6 @@
+# Welcome to the flowdesigner wiki!
+Flow Designer is a concept generated from real scenarios in the digital transformation era. Imagine the scenario you want to become a paperless organization but you have a huge documentation legacy that needs to be converted to the new schema. Currently OCR is a tool that can help you to gather all the text in your documents, but the available tools usually work in the perfect scenario.
+
+The main idea is create a tool similar like an ETL but focused in process images and retrieve text in some format. In Flow Designer you will create a set of tasks to preprocess the image and this should lead you a enhanced results of the OCR.
+
+Bla, bla, bla, OK... You have a document (invoice, ticket, registration form) in a JPG file and need to use OCR to get information because it's not one, these are hundreds of similar documents. Some images are skewed, some other too dark or brilliant. The OCR works fine but only in some of them. Then you go to Flow Designer and create a set of operations to ensure that the input of the OCR is aligned, with the right contrast, etc., thus the OCR result is a lot better ;)
